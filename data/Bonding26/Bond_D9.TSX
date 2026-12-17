@@ -1,0 +1,25 @@
+CATMAN TEST FILE
+PATH=C:\Users\User\Desktop\Catman\Project\Maria
+Jobname=Job1
+Messwertdatei mit Sicherungspfad=C:\Users\User\Desktop\Catman\Project\Maria\Bond_D9.ASC
+Messwertdatei=Bond_D9.ASC
+Dateikommentar=
+Zeitzone=Mitteleuropäische Zeit (UTC+1:00)
+Bearbeiter=
+Abteilung=
+Kommentar=
+Standardmessrate=300 Hz
+Langsame Messrate=10 Hz
+Schnelle Messrate=4800 Hz
+Anzahl Messwerte Standardmessrate=0
+Anzahl Messwerte langsame Messrate=3050
+Anzahl Messwerte schnelle Messrate=0
+Sicherungsmodus=PROMPT
+Leader/Follower-Modus=Nein
+Startmodus=Manuell
+Startzeit=2026/12/07 16:26:48
+Stopmodus=Manuell
+Stopzeit=2026/12/07 16:31:53
+catmanEasy/AP version=5.6.5.8
+Firmware MX840B=4.50.8.0
+DATAFILE=C:\Users\User\Desktop\Catman\Project\Maria\Bond_D9.ASC
