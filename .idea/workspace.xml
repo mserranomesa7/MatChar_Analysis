@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3d58248f-a8ac-4554-90b4-fc7b23050e75" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/MatChar_Analysis.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bond.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sample.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/mserr/PycharmProjects/JupyterProject" value="3NKdBSPqfdeW64toy1HbWypWM6O" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="55" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0339604644586735" />
+      <entry key="MS500" value="1.5143151646709858" />
+      <entry key="S2" value="2.352045005472424" />
+      <entry key="S5" value="3.5046346209047536" />
+      <entry key="S10" value="4.761965978169901" />
+      <entry key="S30" value="7.301457197147657" />
+      <entry key="S60" value="10.288652561071045" />
+      <entry key="M2" value="16.863994395286635" />
+      <entry key="M5" value="35.96043014212028" />
+      <entry key="M10" value="57.10558736244286" />
+      <entry key="M15" value="70.86238553517309" />
+      <entry key="M30" value="100.4791874917031" />
+      <entry key="H1" value="137.99535273004736" />
+      <entry key="H2" value="172.8229825104996" />
+      <entry key="H4" value="197.45862113539053" />
+      <entry key="D1" value="223.1765779218292" />
+      <entry key="W1" value="228.15290198526426" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.1258987500868708E-138" />
+      <entry key="S5" value="6.61606456550232E-56" />
+      <entry key="S10" value="2.57217117756841E-28" />
+      <entry key="S30" value="6.362517335131744E-10" />
+      <entry key="S60" value="2.5753722491215372E-5" />
+      <entry key="M2" value="0.005753479849012416" />
+      <entry key="M5" value="0.17600733270848654" />
+      <entry key="M10" value="0.5843984542937389" />
+      <entry key="M15" value="0.8915778706626588" />
+      <entry key="M30" value="1.4945821880368912" />
+      <entry key="H1" value="2.209826494525978" />
+      <entry key="H2" value="2.8822360565523035" />
+      <entry key="H4" value="3.3674848608028243" />
+      <entry key="D1" value="3.882322736281277" />
+      <entry key="W1" value="3.982857942034643" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.91336093423014" />
+      <entry key="MS500" value="1.4588377844104385" />
+      <entry key="S2" value="2.329612430306602" />
+      <entry key="S5" value="3.4856578841372956" />
+      <entry key="S10" value="4.734669146723699" />
+      <entry key="S30" value="7.269439304525532" />
+      <entry key="S60" value="10.25116508409204" />
+      <entry key="M2" value="16.82709074843602" />
+      <entry key="M5" value="36.09391198705635" />
+      <entry key="M10" value="57.65533374678125" />
+      <entry key="M15" value="71.72554408244731" />
+      <entry key="M30" value="101.95471176541801" />
+      <entry key="H1" value="140.19286057710255" />
+      <entry key="H2" value="175.69777115737028" />
+      <entry key="H4" value="200.82192245288752" />
+      <entry key="D1" value="227.0581226613692" />
+      <entry key="W1" value="232.1356465409255" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NKdBSPqfdeW64toy1HbWypWM6O" />
+  <component name="ProjectSessionTemplates">
+    <option name="inlineTemplate">
+      <template>
+        <option name="modeId" value="InlineAgent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
+      </template>
+    </option>
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3d58248f-a8ac-4554-90b4-fc7b23050e75" name="Changes" comment="" />
+      <created>1796999557368</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796999557368</updated>
+      <workItem from="1796999558435" duration="121000" />
+      <workItem from="1796999867585" duration="2028000" />
+      <workItem from="1797511902291" duration="5379000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
